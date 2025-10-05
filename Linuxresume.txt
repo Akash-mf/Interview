@@ -1,0 +1,45 @@
+Resume
+
+John Doe
+123 Main Street, Cityville, State 12345
+(123) 456-7890 | johndoe@email.com
+
+Summary
+Highly motivated and detail-oriented Linux administrator fresher with a strong passion for system administration and automation. Proficient in Linux, scripting languages like Python, and system monitoring tools. Eager to leverage my skills and knowledge to contribute to an organization's IT infrastructure and operations.
+
+Education
+Bachelor of Science in Computer Science
+XYZ University, Cityville, State
+Graduated: May 2023
+
+Relevant Coursework
+
+Operating Systems
+Computer Networks
+Database Management
+Programming Languages (Python, C++, Java)
+System Administration
+Projects
+
+Python Linux Script to Generate a Disk Usage Report
+
+Developed a Python script to monitor and report disk usage across multiple Linux servers
+Implemented functionality to gather disk usage information using the shutil and os modules
+Generated comprehensive reports in CSV format, including server details, disk partitions, and usage percentages
+Integrated email notification functionality to alert administrators of critical disk usage thresholds
+Utilized cron jobs for scheduling regular report generation and delivery
+Skills
+
+Linux Administration: Proficient in managing and configuring Linux systems (Ubuntu, CentOS, Red Hat)
+Scripting Languages: Python, Bash
+System Monitoring: Nagios, Zabbix, Prometheus
+Virtualization: VMware, KVM
+Version Control: Git
+Networking: TCP/IP, DNS, DHCP, Firewalls
+Certifications
+
+Linux Professional Institute (LPI) Linux Essentials Certificate
+Activities
+
+Member, Open Source Community Club
+Volunteered at local coding workshops for high school students

@@ -1,0 +1,31 @@
+Introduction
+At IBM, work is more than a job – it’s a calling: To build. To design. To code. To consult. To think along with clients and sell. To make markets. To invent. To collaborate. Not just to do something better, but to attempt things you’ve never thought possible. Are you ready to lead in this new era of technology and solve some of the world’s most challenging problems? If so, lets talk.
+
+Your Role and Responsibilities
+We are looking for an amazing Python Engineer for a role with a growth opportunity!
+Databand (an IBM company) is the leading data observability platform for modern enterprises that’s built by engineers for engineers.
+
+Our mission is to help organizations build better data products and trust in their data. We do that by providing data teams comprehensive visibility into the health of their data pipelines using our SDK and complex monitoring and impact detection platform. Thanks to our deep monitoring they can gain confidence in their quality data and respond proactively to new issues.
+
+We want you to join Databand team (The Band) and help us with building a product for fellow engineers, using a cutting-edge technological stack and the highest engineering standards.
+
+As a Python Engineer in Databand, you will:
+
+Create a top-notch SaaS and On-Prem application for Data Engineers and Data Managers that monitors data reliability issues in their data pipelines.
+Build Databand’s Python SDK (dbnd), integrating it with various data monitoring tools.
+Thoroughly learn and integrate with the most cutting-edge technologies in the data world, such as Snowflake, Fivetran, Airflow, DBT, Spark and more.
+Develop our cutting-edge automatic Alerting & Notification mechanism that detects data issues in real-time and collaborate with different stakeholders.
+Drive impact directly on Databand’s business by working and collaborating with your team, managers, and peers in a stream-aligned team that is driven by clear business KPIs.
+Maintain an awesome engineering culture that emphasizes achieving business goals in a cutting-edge technologies environment.
+This role requires start in January 2024.
+
+Required Technical and Professional Expertise
+
+Experience in Python
+Experience in backend engineering, working on SaaS production systems
+Business orientation – understanding the value of the features you are working on and take the right technological decisions to achieve the value
+Experience with designing and implementing a microservices architecture system including different communication patterns such as REST API and event-driven messages
+Experience with massive SQL DBs and dealing with hard performance issues
+Experience in working in a high industry standard CI\\CD, and development cycle processes
+
+Preferred Technical and Professional Expertise

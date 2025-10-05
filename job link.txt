@@ -1,0 +1,49 @@
+https://talentsjobs.in/
+
+Thank you for giving me the opportunity
+
+my name is Akash. I'm from Chennai. I have completed my master's in computer Application at S.A.Engineering College.
+I am now coming to my strength. I have excellent communication skills. I'm eager to learn different things.
+my hobbies are meditation and yoga. I always used to keep calm and relaxed during the ups and downs of my life doing some meditation and yoga. 
+Again thank you for allowing me to introduce myself.
+
+As a Data Engineer, you will be responsible for building and testing data engineering solutions using SQL on Cloud platforms
+
+Defining orchestration pipelines and CICD process
+Defining coding standards to maintain good code quality
+You will be part of customer engagements and need to interact with Tiger onsite resources or with client directly if needed
+You will be mentoring the data engineering team for your module
+Define and perform code review and code promotion
+Define and train team members on new process and technologies needed for the project
+Job Requirement
+
+
+Must have hands – on experience with:
+
+1. SQL (Redshift, BigQuery or equivalent)
+2. DBT
+3. Python
+Should have solution experience with designing end to end data flows
+Should have lead a team of more than 5 developers
+Good understanding on Data Engineering concepts and architecture
+Good understanding on Data pipelines, orchestration, data warehouse concepts
+Good to have:
+1. Hands on experience with Databricks, Snowflake
+2. Working with NoSQL databases
+3. Hands on experience with PySpark
+Good oral and written communication skills
+
+
+Self-Introduction:
+
+Thank you for giving me the opportunity to introduce myself. My name is Akash, and I’m from Chennai. I hold a Master’s degree in Computer Application from S.A. Engineering College.
+
+I have a strong foundation in data engineering, with hands-on experience in SQL, DBT, and Python. I’m adept at building and testing data engineering solutions on cloud platforms like Redshift and BigQuery. My experience includes defining orchestration pipelines, implementing CI/CD processes, and ensuring high code quality through the establishment of coding standards.
+
+In addition to my technical skills, I have experience leading teams, mentoring junior engineers, and driving successful customer engagements. I take pride in my ability to communicate effectively and collaborate with both on-site and client teams.
+
+Outside of work, I practice meditation and yoga, which help me maintain calm and focus, even during challenging situations.
+
+I am eager to bring my skills in data engineering, team leadership, and continuous learning to this role. Thank you again for this opportunity to introduce myself.
+
+This version highlights your technical skills and experience while also incorporating your personal strengths.
